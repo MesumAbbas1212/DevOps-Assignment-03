@@ -39,8 +39,6 @@ def index():
         errors = []
         if not name:
             errors.append('Name is required')
-        if not reg_no:
-            errors.append('Registration number is required')
         if not assignment_title:
             errors.append('Assignment title is required')
         if not submission_url:
